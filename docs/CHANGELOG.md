@@ -1,6 +1,7 @@
 ## [Unreleased](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) - ××××-××-××
 **Lara's movement**
 - Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)
+- Fixed Lara crouching before she stands up when she climbs onto some raising blocks, such as in Tomb of Seth and Tomb of Semerkhet (TRX2213, regression from 1.12)
 
 
 ## [1.12](https://github.com/LostArtefacts/TRX/compare/trx-1.11.1...trx-1.12) - 2026-11-02
